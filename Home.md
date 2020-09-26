@@ -12,4 +12,6 @@ in the third part of the project ,  We want to see many bouncing balls. In this 
 
 > java -cp biuoop-1.4.jar:. MultipleBouncingBallsAnimation 12 2 3 4 2 9
 This will create an animation with 6 balls, of sizes 12, 2, 3, 4, 2 and 9 respectively. Each ball will start in a random location on the screen. Each ball will start with a different speed -- we want larger balls to be slower (but balls above size 50 can all have the same slow speed). Each ball will change direction when hitting the window border.
+the image will look like that:
+![image](https://user-images.githubusercontent.com/45967369/94345315-b1b6af00-002d-11eb-800f-897aaf446460.png)
 
